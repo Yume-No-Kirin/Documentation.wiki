@@ -7,7 +7,7 @@ A quick reference guide for using **Ollama** efficiently on Linux.
 ## 🚀 Getting Started
 
 ### Install Ollama
-If not installed yet:
+Updadte or if not installed yet:
 ```
 curl -fsSL https://ollama.ai/install.sh | sh
 ```
