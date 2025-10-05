@@ -8,6 +8,8 @@ This wiki compiles notes, resources, and insights across key areas: AI, book pub
 ## 🔹 Table of Contents
 
 ### 1. Artificial Intelligence
+
+#### Ollama
 - [Notes & Concepts](AI/Notes)
 - [Resources & Courses](AI/Resources)
 - [Projects & Experiments](AI/Projects)
