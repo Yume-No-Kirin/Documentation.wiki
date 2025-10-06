@@ -12,12 +12,12 @@ This wiki is designed to help you:
 
 ## Quick Navigation
 
-- 🚀 [Getting Started](Getting-Started/Installation) – Installation & setup guides
-- 🤖 [AI Projects](AI-Projects/Overview) – Experiments, deployment, prompts
-- 🛠 [Dev Tools](Dev-Tools/Docker-Setup) – Docker, workflows, version control
-- 📖 [Tutorials & Guides](Tutorials/Tutorial-1) – Step-by-step tutorials
-- 🔗 [References](References/API-Documentation) – APIs, links, and documentation
-- ✨ [Extras](Extras/Tips-Tricks) – Tips, tricks, and FAQ
+- 🚀 [Getting Started]() – Installation & setup guides
+- 🤖 [AI Projects]() – Experiments, deployment, prompts
+- 🛠 [Dev Tools]() – Docker, workflows, version control
+- 📖 [Tutorials & Guides]() – Step-by-step tutorials
+- 🔗 [References]() – APIs, links, and documentation
+- ✨ [Extras]() – Tips, tricks, and FAQ
 
 ---
 
