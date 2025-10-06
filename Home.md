@@ -9,4 +9,5 @@ Welcome to my centralized knowledge base.
 ### 1. Artificial Intelligence
 
 - #### [Ollama](Ollama)
+- #### [n8n](n8n)
 
