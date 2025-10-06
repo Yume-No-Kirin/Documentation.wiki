@@ -1,3 +1,16 @@
-#### AI
-- [Ollama](Ollama)
-- [n8n](n8n)
+# 📚 Wiki Navigation
+
+## 🏠 Home
+
+## 🚀 Getting Started
+
+## 🤖 AI Projects
+
+## 🛠 Dev Tools
+
+## 📖 Tutorials & Guides
+- [n8n - Local Hosting with Docker and Cloudflare](n8n/n8n-local-hosting)
+
+## 🔗 References
+
+## ✨ Extras
