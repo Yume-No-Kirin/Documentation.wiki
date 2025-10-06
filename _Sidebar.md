@@ -14,3 +14,4 @@
 ## 🔗 References
 
 ## ✨ Extras
+- [Ollama Command Cheat Sheet (Linux)](ollama/ollama-cheat-sheet)
