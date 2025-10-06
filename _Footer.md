@@ -6,10 +6,10 @@ It covers AI projects, development tools, tutorials, and best practices.
 
 ## 📌 Quick Links
 - [Home](Home)
-- [Getting Started](Getting-Started/Installation)
-- [AI Projects](AI-Projects/Overview)
-- [Dev Tools](Dev-Tools/Docker-Setup)
-- [Tutorials & Guides](Tutorials/Tutorial-1)
+- [Getting Started]()
+- [AI Projects]()
+- [Dev Tools]()
+- [Tutorials & Guides]()
 
 ## ⚡ Notes
 - All commands, code snippets, and examples are provided as **copy-paste ready blocks**.
