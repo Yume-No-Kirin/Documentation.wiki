@@ -1,6 +1,3 @@
-# Home
-
-- [Home](Home)
-- [Getting Started](Getting-Started)
-- [Tutorials](Tutorials)
-- [API Reference](API-Reference)
+#### AI
+- [Ollama](Ollama)
+- [n8n](n8n)
