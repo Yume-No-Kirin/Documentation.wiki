@@ -9,7 +9,8 @@
 ## 🛠 Dev Tools
 
 ## 📖 Tutorials & Guides
-- [n8n - Local Hosting with Docker and Cloudflare](n8n‐local‐hosting)
+- [n8n‐nocodb same internal network](n8n‐nocodb same internal network)
+- [n8n - Local Hosting with Docker and Cloudflare](n8n‐local‐hosting) _deprecated_
 
 ## 🔗 References
 
