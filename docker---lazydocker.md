@@ -97,3 +97,8 @@ docker run --rm --gpus all nvidia/cuda:12.2.2-base-ubuntu22.04 nvidia-smi
 - NVIDIA Container Toolkit est actif.
 - Les conteneurs Docker peuvent utiliser le GPU.
 - Les tests avec `nvidia-smi` passent correctement.
+
+## Lazydocker
+- GUI terminal pour docker
+- Démarrer avec commande lazydocker
+- https://github.com/jesseduffield/lazydocker/tree/master/docs/keybindings
