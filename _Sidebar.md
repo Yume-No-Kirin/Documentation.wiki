@@ -5,6 +5,7 @@
 ## 🚀 Getting Started
 
 ## 🤖 AI Projects
+- [Lora-Training](Lora-Training)
 
 ## 🛠 Dev Tools
 
