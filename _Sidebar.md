@@ -18,3 +18,4 @@
 
 ## ✨ Extras
 - [Ollama Command Cheat Sheet (Linux)](ollama-cheat-sheet)
+- [ComfyUI-Cheatsheet](ComfyUI-Cheatsheet)
